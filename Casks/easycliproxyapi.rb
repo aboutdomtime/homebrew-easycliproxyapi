@@ -1,9 +1,9 @@
 cask "easycliproxyapi" do
   arch arm: "aarch64", intel: "amd64"
 
-  version "0.3.123"
-  sha256 arm:   "5830ff6c5ef592121a2eeb05b7a8c4fa53ceffff22674bdd42e4dedcd47b288f",
-         intel: "768088f57cd55458ab8adc579ad1462307796f0f8f7a4e00a44ee99f8e497da5"
+  version "0.3.125"
+  sha256 arm:   "613d9ff841610f59018f4fd3721ceed30b0d42e889bcd00a72de30d402c10c99",
+         intel: "d6d1263a81da17c97a84abc4093c5bb369f73d615b66270e7455e52035d99e83"
 
   url "https://github.com/router-for-me/EasyCLIProxyAPI/releases/download/v#{version}/EasyCLIProxyAPI-v#{version}-Darwin-#{arch}.dmg"
   name "EasyCLIProxyAPI"
